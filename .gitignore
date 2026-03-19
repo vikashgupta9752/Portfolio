@@ -1,0 +1,9 @@
+# Standard gitignore for web projects
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+tmp/
+*.tmp

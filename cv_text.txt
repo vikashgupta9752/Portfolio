@@ -1,0 +1,59 @@
+Vikash  Gupta  
+LinkedIn: https://www.linkedin.com/in/vikash -gupta43  Email:  vikashgupta67429@gmail.com  
+GitHub:  https://github.com/vashgupta9752  Mobile:  9399899184  
+SKILLS  
+Languages : C++,  Python, C,  Java  
+Tools/Platforms : GitHub,  MongoDB,  MS SQL  Server,  Node.js,  Express.js,  React.js,  Tailwind CSS,  Netlify  
+Soft  Skills : Strong  Problem -Solving  Ability,  Analytical  Thinking, Collaborative  Mindset 
+PROJECTS  
+Smart  Rental: Intelligent  Property  Matching  | GitHu b Jan’ 26 
+• Built  a full-stack  rental  marketplace  enabling  property  owners  to list properties  and customers  to 
+search, filter, and book through separate Seller and Customer dashboards.  
+• Implemented  an intelligent  recommendation  system  using  optimized  Data  Structures  and 
+Algorithms to match users with suitable properties based on preferences, pricing, and availability.  
+• Integrated  secure  authentication,  real-time  booking  management,  dynamic  property  filtering,  and 
+responsive UI to ensure smooth user experience and scalable system performance.  
+• Tech  Stack:  MongoDB,  Express.js,  React.js,  Node.js  (MERN),  JavaScript,  REST  APIs,  JWT,  DSA.  
+Collaborative  Recipe  Book  | GitHub   Dec’ 25 
+• Developed  a collaborative  web application  that allows  users  to create,  edit,  share,  and explore  recipes  in 
+a centralized platform with role -based access control.  
+• Implemented  features  such  as user  authentication,  recipe  categorization,  search  and filtering,  and real-
+time  content  updates  to enhance  collaboration  and user engagement.  
+• Designed  a responsive  and intuitive  interface  ensuring  seamless  user  experience,  efficient  data 
+handling, and secure content management.  
+• Tech  Stack:  React.js,  Node.js,  Express.js,  MongoDB,  JavaScript,  REST  APIs,  JWT  , Git/GitHub.  
+Dashboard  For National  Accounts  | GitHub  Apr’ 25 
+• Developed  a centralized  dashboard  to manage  national  account  records,  enabling  efficient  data 
+entry, monitoring, updating, and reporting through a structured administrative interface  
+• Implemented  secure  login  authentication,  dynamic  data  visualization,  and CRUD  operations  to ensure 
+accurate record management and streamlined workflow.  
+• Designed  a responsive  and user -friendly  interface  with  optimized  backend  processing  to enhance  system 
+performance and data accessibility.  
+• Teck  Stack:  HTML,  Tailwind  CSS,  JavaScript,  PHP,  XAMPP,  MySQL.  
+ 
+TRAINING  
+C++  Programming: OOPs  and DSA  | Cse Pathshala  Jun’  25 – Jul’ 25 
+• Strengthened  proficiency  in C++  Programming  by implementing  clean,  modular  code  using  STL,  pointers, 
+and efficient memory management.  
+• Applied Object -Oriented  Programming  concepts —Encapsulation, Inheritance, Polymorphism, and 
+Abstraction —to build structured and reusable applications.  
+• Practiced  Data  Structure  & Algorithm  by solving  numerous  problems  using  arrays,  linked  lists,  trees,  graphs, 
+and dynamic programming, improving problem -solving efficiency.  
+ 
+CERTIFICATES  
+• ReactJs  | Hacker Rank  Feb’ 26 
+• Internet  Of Things  | NPTEL  Oct’25  
+ACHIVEMENT  
+• Solved  150+  Questions  on Leetcode  , demonstrating  strong  problem -solving  skills  and consistent 
+performance in competitive programming.  
+• Secured  a Top  5 position in  a Hackathon , showcasing  teamwork,  innovation,  and the ability  to build 
+practical solutions under time constraints.  
+ 
+EDUCATION  
+Lovely  Professional  University  Phagwara,  Punjab  
+Bachelor  of Technology  Aug’  23 – Present  
+Computer  Scienceand  Engineering|  CGPA:8.07  
+Saraswati Shishu Mandir School  Khajuraho,  Madhya  Pradesh 
+Secondary  |Percentage:98.25   Jul’ 19 – Mar’  20 
+Saraswati  Shishu  Mandir  School  Khajuraho,  Madhya  Pradesh  
+Higher  Secondary  | Percentage:89.2  Jul’ 21 – Mar’  22 

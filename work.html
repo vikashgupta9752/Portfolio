@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Work</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Background Glows -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">VG <span>Portfolio</span></a>
+        <ul class="navlist">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="work.html" class="active">Work</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="service.html">Service</a></li>
+        </ul>
+    </header>
+
+    <div class="page-wrapper">
+        <section class="about-section glass-card">
+            <h1 class="page-title">What I <span>Do</span></h1>
+
+            <p class="about-text">
+                I am a <strong style="color:var(--text-primary); font-weight:600;">B.Tech CSE (3rd Year) student</strong>  
+                at Lovely Professional University, Jalandhar, Punjab (India).  
+                <br><br>
+                My domain is <strong style="color:var(--accent-cyan); font-weight:600;">Full Stack Web Development</strong>,  
+                and I work on building modern, responsive, and dynamic web applications.
+            </p>
+
+            <h3 style="margin-top: 1.5rem; margin-bottom: 1rem; font-size: 1.3rem; text-align: left; width: 100%; color: var(--accent-cyan);">Technologies I Work With:</h3>
+
+            <div class="skill-pills" style="justify-content: flex-start; margin-top: 0; width: 100%;">
+                <span class="skill-pill">HTML, CSS, JS</span>
+                <span class="skill-pill">React.js</span>
+                <span class="skill-pill">Node.js</span>
+                <span class="skill-pill">Express.js</span>
+                <span class="skill-pill">MongoDB</span>
+                <span class="skill-pill">REST APIs</span>
+                <span class="skill-pill">Git & GitHub</span>
+            </div>
+
+            <h3 style="margin-top: 2rem; margin-bottom: 1rem; font-size: 1.3rem; text-align: left; width: 100%; color: var(--accent-purple);">Recent Work:</h3>
+
+            <ul class="about-skills" style="grid-template-columns: 1fr;">
+                <li><i class="fa-solid fa-code-commit"></i> Created a Math Problem Solver AI using Mistral AI (Streamlit App)</li>
+                <li><i class="fa-solid fa-code-commit"></i> Built Portfolio Websites for Practice</li>
+                <li><i class="fa-solid fa-code-commit"></i> Developed Chatbot with Gemini API</li>
+                <li><i class="fa-solid fa-code-commit"></i> Worked on Node.js + Express backend projects</li>
+                <li><i class="fa-solid fa-code-commit"></i> Created small full-stack applications</li>
+            </ul>
+
+            <div class="btn-container" style="justify-content: center; margin-top: 3rem;">
+                <button onclick="window.location.href='index.html'" class="btn btn-secondary">Back Home</button>
+                <button onclick="window.location.href='https://github.com'" class="btn btn-primary">View GitHub</button>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

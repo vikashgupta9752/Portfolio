@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Vikash Gupta</title>
+    <link rel="stylesheet" href="main.css?v=10">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">VG <span>Portfolio</span></a>
+        <nav>
+            <ul class="navlist">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="resume.html" class="active">Resume</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-wrapper">
+        <h1 class="page-title" style="margin-bottom: 2rem;">My <span>Resume</span></h1>
+
+        <!-- Contact Info Cards -->
+        <div class="resume-contact-cards" style="display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 3rem;">
+            <span class="resume-contact-card"><i class="fa-solid fa-envelope" style="color: #cbd5e1;"></i> vikashgupta67429@gmail.com</span>
+            <span class="resume-contact-card"><i class="fa-solid fa-phone" style="color: #cbd5e1;"></i> +91-9399899184</span>
+            <span class="resume-contact-card"><i class="fa-brands fa-linkedin" style="color: #cbd5e1;"></i> <a href="https://www.linkedin.com/in/vikashgupta9752" target="_blank" style="color: inherit; text-decoration: none;">LinkedIn</a></span>
+            <span class="resume-contact-card"><i class="fa-brands fa-github" style="color: #cbd5e1;"></i> <a href="https://github.com/vikashgupta9752" target="_blank" style="color: inherit; text-decoration: none;">GitHub</a></span>
+        </div>
+
+        <!-- Tabs -->
+        <div class="resume-tabs">
+            <button class="resume-tab active" data-target="education">Education</button>
+            <button class="resume-tab" data-target="skills">Skills</button>
+            <button class="resume-tab" data-target="projects">Projects</button>
+            <button class="resume-tab" data-target="extracurricular">Extracurricular</button>
+            <button class="resume-tab" data-target="certificates">Certificates</button>
+            <button class="resume-tab" data-target="achievements">Achievements</button>
+        </div>
+
+        <!-- Content Sections -->
+        <div class="resume-content-section active" id="education">
+            <div class="resume-card glass-card">
+                <div class="resume-card-header">
+                    <div>
+                        <h3>Lovely Professional University</h3>
+                        <p class="institution-location">Punjab, India</p>
+                    </div>
+                    <div class="resume-date">Aug 2023 - Present</div>
+                </div>
+                <div class="resume-card-body">
+                    <p><strong>Bachelor of Technology - Computer Science and Engineering</strong></p>
+                    <p>CGPA: 8.07</p>
+                </div>
+            </div>
+
+            <div class="resume-card glass-card">
+                <div class="resume-card-header">
+                    <div>
+                        <h3>Saraswati Shishu Mandir School</h3>
+                        <p class="institution-location">Khajuraho, Madhya Pradesh</p>
+                    </div>
+                    <div class="resume-date">Jul 2021 - Mar 2022</div>
+                </div>
+                <div class="resume-card-body">
+                    <p><strong>Higher Secondary</strong></p>
+                    <p>Percentage: 89.2%</p>
+                </div>
+            </div>
+
+            <div class="resume-card glass-card">
+                <div class="resume-card-header">
+                    <div>
+                        <h3>Saraswati Shishu Mandir School</h3>
+                        <p class="institution-location">Khajuraho, Madhya Pradesh</p>
+                    </div>
+                    <div class="resume-date">Jul 2019 - Mar 2020</div>
+                </div>
+                <div class="resume-card-body">
+                    <p><strong>Secondary</strong></p>
+                    <p>Percentage: 98.25%</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="resume-content-section" id="skills">
+            <div class="resume-card glass-card" style="text-align: center;">
+                <p>See the <a href="skills.html" style="color: var(--accent-purple); font-weight: 600;">Skills page</a> for a detailed technical stack breakdown.</p>
+            </div>
+        </div>
+
+        <div class="resume-content-section" id="projects">
+            <div class="resume-card glass-card" style="text-align: center;">
+                <p>See the <a href="projects.html" style="color: var(--accent-purple); font-weight: 600;">Projects page</a> for portfolio showcase.</p>
+            </div>
+        </div>
+
+        <div class="resume-content-section" id="extracurricular">
+            <div class="resume-card glass-card">
+                <div class="resume-card-header">
+                    <div>
+                        <h3>Student Coordinator</h3>
+                        <p class="institution-location">Tech Club LPU</p>
+                    </div>
+                    <div class="resume-date">2023 - Present</div>
+                </div>
+                <div class="resume-card-body">
+                    <p><strong>Core Team Member</strong></p>
+                    <p>Organizing tech events, hackathons, and managing the core technical team representing the department.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="resume-content-section" id="certificates">
+            <div class="resume-card glass-card" style="text-align: center;">
+                <p>See the <a href="certifications.html" style="color: var(--accent-purple); font-weight: 600;">Certifications page</a> for my verified certificates.</p>
+            </div>
+        </div>
+        
+        <div class="resume-content-section" id="achievements">
+            <div class="resume-card glass-card">
+                <div class="resume-card-header">
+                    <div>
+                        <h3 style="color: var(--accent-purple);"><i class="fa-solid fa-code"></i> <a href="https://leetcode.com/u/vikashgupta9752/" target="_blank" style="color: inherit; text-decoration: none;">LeetCode</a></h3>
+                    </div>
+                </div>
+                <div class="resume-card-body">
+                    <p><strong>Completed 150+ Questions</strong></p>
+                    <p>Demonstrated strong problem-solving skills in Data Structures and Algorithms across arrays, lists, dynamic programming, and graphs.</p>
+                </div>
+            </div>
+
+            <div class="resume-card glass-card">
+                <div class="resume-card-header">
+                    <div>
+                        <h3 style="color: var(--accent-cyan);"><i class="fa-solid fa-trophy"></i> Hackathon</h3>
+                    </div>
+                </div>
+                <div class="resume-card-body">
+                    <p><strong>Achieved Top 5 Rank</strong></p>
+                    <p>Built an innovative full-stack project under time constraints and showcased robust architecture to the judging panel.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Button -->
+        <div style="margin-top: 3rem; text-align: center;">
+            <a href="vikash CV Fina6.pdf" download class="btn" style="background: var(--accent-purple); color: white; padding: 1rem 3rem; border-radius: 8px; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fa-solid fa-file-alt"></i> Download Resume</a>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('.resume-tab');
+            const sections = document.querySelectorAll('.resume-content-section');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+
+                    const target = tab.getAttribute('data-target');
+
+                    sections.forEach(section => {
+                        if (section.id === target) {
+                            section.classList.add('active');
+                        } else {
+                            section.classList.remove('active');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
